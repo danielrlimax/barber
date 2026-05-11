@@ -1,0 +1,68 @@
+import { Service } from '../types';
+
+export const services: Service[] = [
+  {
+    id: 'corte-classico',
+    name: 'Corte Classico',
+    description: 'Corte tradicional com tesoura e maquina, finalizacao com pomada',
+    duration: 30,
+    price: 45,
+    iconId: 'scissors',
+  },
+  {
+    id: 'corte-degrade',
+    name: 'Corte Degrade',
+    description: 'Degrade americano ou europeu com acabamento perfeito',
+    duration: 40,
+    price: 55,
+    iconId: 'razor',
+  },
+  {
+    id: 'barba',
+    name: 'Barba',
+    description: 'Aparar e modelar a barba com navalha e toalha quente',
+    duration: 25,
+    price: 35,
+    iconId: 'beard',
+  },
+  {
+    id: 'corte-barba',
+    name: 'Corte + Barba',
+    description: 'Combo completo de corte e barba com acabamento premium',
+    duration: 60,
+    price: 75,
+    iconId: 'combo',
+  },
+  {
+    id: 'pigmentacao',
+    name: 'Pigmentacao',
+    description: 'Pigmentacao capilar para cobertura de fios brancos',
+    duration: 45,
+    price: 60,
+    iconId: 'paint',
+  },
+  {
+    id: 'hidratacao',
+    name: 'Hidratacao Capilar',
+    description: 'Tratamento de hidratacao profunda para cabelos',
+    duration: 35,
+    price: 50,
+    iconId: 'droplet',
+  },
+  {
+    id: 'sobrancelha',
+    name: 'Design de Sobrancelha',
+    description: 'Modelagem e alinhamento da sobrancelha masculina',
+    duration: 15,
+    price: 20,
+    iconId: 'eyebrow',
+  },
+  {
+    id: 'platinado',
+    name: 'Platinado / Descoloracao',
+    description: 'Descoloracao completa ou parcial com produtos profissionais',
+    duration: 90,
+    price: 120,
+    iconId: 'bolt',
+  },
+];
